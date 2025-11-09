@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athena Venture - Desarrollo e Incubación Tecnológica</title>
+    
+    <!-- Google Fonts - Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="Assent/css/style.css">
+    <link rel="stylesheet" href="Assent/css/login.css">
+    <link rel="stylesheet" href="Assent/css/dashboard.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                                 <div class="nav-logo">
+                     <span class="logo-text">ATHENA VENTURE</span>
+                 </div>
+                 <ul class="nav-menu">
+                     <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                     <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                     <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                     <li><a href="athena-lab.html" class="nav-link">Athena Lab</a></li>
+                     <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                     <li><a href="#alianzas" class="nav-link">Alianzas</a></li>
+                     <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                     <li><a href="#" class="nav-link login-btn" onclick="openLoginModal()">Acceso Clientes</a></li>
+                 </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+         <!-- Hero Section -->
+     <section id="inicio" class="hero">
+         <div class="hero-container">
+             <div class="hero-content">
+                 <h1 class="hero-title">¿Qué hacemos por tu startup o empresa?</h1>
+                 <p class="hero-subtitle">Desarrollamos soluciones tecnológicas a medida de tus necesidades. Desde el Norte de Chile, transformamos ideas en productos digitales con desarrollo especializado e incubación estratégica enfocada en mejora de procesos.</p>
+                 <div class="hero-buttons">
+                     <a href="#contacto" class="btn btn-primary">Impulsa tu proyecto</a>
+                     <a href="athena-lab.html" class="btn btn-lab">Athena Lab</a>
+                     <a href="#servicios" class="btn btn-secondary">Conoce nuestros servicios</a>
+                 </div>
+             </div>
+             <div class="hero-image">
+                 <img src="Assent/img/logos/logo 1980 x 1080.png" alt="Athena Venture" class="hero-logo">
+             </div>
+         </div>
+     </section>
+
+    <!-- Incubación 2025 Section -->
+    <section class="incubacion-section">
+        <div class="container">
+            <div class="incubacion-content">
+                                 <h2>¡Convocatoria Incubación 2026!</h2>
+                 <p>Impulsa tu startup con nuestro programa anual. ¡Iniciamos en Mayo 2026!</p>
+                <div class="countdown">
+                    <div class="countdown-item">
+                        <span id="days">00</span>
+                        <span class="countdown-label">días</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="hours">00</span>
+                        <span class="countdown-label">horas</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="minutes">00</span>
+                        <span class="countdown-label">minutos</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span id="seconds">00</span>
+                        <span class="countdown-label">segundos</span>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-primary">Descargar Bases (Próximamente)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section id="nosotros" class="nosotros">
+         <div class="container">
+             <div class="section-header">
+                 <h2>Innovar desde el origen para cambiar el mundo</h2>
+                 <p>Athena Venture conecta talento, innovación y estrategia para crear soluciones tecnológicas a medida de tus necesidades. Nuestro enfoque personalizado garantiza que cada proyecto se desarrolle según tus requerimientos específicos, transformando tu visión en productos digitales de alto impacto.</p>
+             </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">+15</div>
+                    <div class="stat-label">Startups incubadas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Alianzas estratégicas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Innovación sostenible</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <div class="section-header">
+                                 <h2>¿Qué hacemos por tu startup o empresa?</h2>
+                 <p>Te acompañamos en cada paso del camino para transformar tu idea en un proyecto de alto impacto.</p>
+            </div>
+            <div class="servicios-grid">
+                                 <div class="servicio-card">
+                     <div class="servicio-icon">
+                         <i class="fas fa-rocket"></i>
+                     </div>
+                     <h3>Incubación de Startups y Empresas</h3>
+                     <p>Acompañamos tu proyecto desde la idea hasta su consolidación, con asesoría y mentoría experta.</p>
+                 </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Mejora de Procesos</h3>
+                    <p>Optimizamos y digitalizamos tus procesos empresariales para maximizar eficiencia y productividad.</p>
+                </div>
+                 <div class="servicio-card">
+                     <div class="servicio-icon">
+                         <i class="fas fa-code"></i>
+                     </div>
+                     <h3>Desarrollo a Medida</h3>
+                     <p>Creamos soluciones tecnológicas personalizadas según tus necesidades específicas. Cada proyecto se desarrolla de manera única para satisfacer tus requerimientos y objetivos de negocio.</p>
+                 </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Validación Tecnológica</h3>
+                    <p>Evaluamos y fortalecemos tu propuesta con rigurosidad técnica para maximizar tu éxito.</p>
+                </div>
+                                 <div class="servicio-card">
+                     <div class="servicio-icon">
+                         <i class="fas fa-chart-line"></i>
+                     </div>
+                     <h3>Mejoramiento Continuo</h3>
+                     <p>Implementamos metodologías de mejora continua para optimizar constantemente tus procesos y resultados.</p>
+                 </div>
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Mentoría Especializada</h3>
+                    <p>Acceso a mentores expertos en tecnología, negocios y desarrollo de startups.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Proyectos Section -->
+     <section id="proyectos" class="proyectos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Historias de innovación que ya impactan el mundo</h2>
+                <p>Descubre los proyectos que ya forman parte de la comunidad de Athena Venture.</p>
+            </div>
+            <div class="proyectos-grid">
+                <div class="proyecto-card">
+                    <div class="proyecto-image">
+                        <img src="Assent/img/incubados/fondo sm.png" alt="Proyecto SM">
+                    </div>
+                                         <div class="proyecto-content">
+                         <h3>Proyecto SM</h3>
+                         <p>Plataforma educativa innovadora que revoluciona la forma de aprender y enseñar.</p>
+                         <div class="proyecto-status">
+                             <span class="status-badge active">Activo</span>
+                         </div>
+                     </div>
+                </div>
+                <div class="proyecto-card">
+                    <div class="proyecto-image">
+                        <img src="Assent/img/incubados/fondo vitech.png" alt="Proyecto Vitech">
+                    </div>
+                                         <div class="proyecto-content">
+                         <h3>Proyecto Vitech</h3>
+                         <p>Sistema de análisis de vibraciones para monitoreo y mantenimiento predictivo industrial.</p>
+                         <div class="proyecto-status">
+                             <span class="status-badge active">Activo</span>
+                         </div>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section class="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo que dicen nuestros emprendedores</h2>
+            </div>
+            <div class="testimonio-slider">
+                <div class="testimonio-card">
+                    <div class="testimonio-content">
+                        <p>"Desde la ideación de nuestro proyecto, Athena Venture nos ha apoyado en cada paso. Gracias a su respaldo, hemos podido dar un salto en innovación y abrir un nuevo mundo de oportunidades y proyecciones."</p>
+                    </div>
+                    <div class="testimonio-author">
+                        <img src="Assent/img/incubados/Jose Miguel.jpg" alt="José Miguel" class="author-image">
+                        <div class="author-info">
+                            <h4>José Miguel</h4>
+                            <span>CEO, Proyecto SM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonio-card">
+                    <div class="testimonio-content">
+                        <p>"La experiencia con Athena Venture ha sido transformadora. Su enfoque en mejora de procesos nos ha permitido optimizar nuestras operaciones y escalar de manera sostenible."</p>
+                    </div>
+                    <div class="testimonio-author">
+                        <img src="Assent/img/incubados/milton.jpg" alt="Milton" class="author-image">
+                        <div class="author-info">
+                            <h4>Milton</h4>
+                            <span>CEO, Proyecto Vitech</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alianzas Section -->
+    <section id="alianzas" class="alianzas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Unidos a líderes globales para impulsar tu éxito</h2>
+                <p>Colaboramos con instituciones de renombre para construir un ecosistema de innovación sólido y sostenible.</p>
+            </div>
+            <div class="alianzas-grid">
+                <div class="alianza-card">
+                    <div class="alianza-logo">
+                        <img src="Assent/img/convenios/microsoft.png" alt="Microsoft">
+                    </div>
+                    <h3>Microsoft</h3>
+                    <p>Alianza estratégica para el impulso de startups tecnológicas en etapas tempranas.</p>
+                </div>
+                <div class="alianza-card">
+                    <div class="alianza-logo">
+                        <img src="Assent/img/convenios/unap.png" alt="Universidad Arturo Prat">
+                    </div>
+                    <h3>Universidad Arturo Prat (UNAP)</h3>
+                    <p>Convenio de colaboración para fomentar la innovación desde la educación superior.</p>
+                </div>
+                <div class="alianza-card">
+                    <div class="alianza-logo">
+                        <img src="Assent/img/convenios/ceduc.png" alt="CEDUC UCN">
+                    </div>
+                    <h3>CEDUC UCN</h3>
+                    <p>Colaboración para el desarrollo de proyectos de impacto regional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <div class="section-header">
+                <h2>¿Listo para llevar tu proyecto al siguiente nivel?</h2>
+                <p>Únete a Athena Venture y forma parte de la próxima generación de innovación tecnológica.</p>
+            </div>
+            <div class="contacto-content">
+                                 <div class="contacto-form">
+                     <h3>¡Postula tu proyecto!</h3>
+                     <form id="contactForm">
+                         <div class="form-group">
+                             <label for="nombreProyecto">Nombre completo *</label>
+                             <input type="text" id="nombreProyecto" name="nombreProyecto" required>
+                         </div>
+                         <div class="form-group">
+                             <label for="emailProyecto">Correo electrónico *</label>
+                             <input type="email" id="emailProyecto" name="emailProyecto" required>
+                         </div>
+                         <div class="form-group">
+                             <label for="telefonoProyecto">Teléfono</label>
+                             <input type="tel" id="telefonoProyecto" name="telefonoProyecto">
+                         </div>
+                         <div class="form-group">
+                             <label for="nombreEmpresa">Nombre de la empresa/startup</label>
+                             <input type="text" id="nombreEmpresa" name="nombreEmpresa">
+                         </div>
+                         <div class="form-group">
+                             <label for="etapa">Selecciona la etapa de tu proyecto *</label>
+                             <select id="etapa" name="etapa" required>
+                                 <option value="">Selecciona una opción</option>
+                                 <option value="idea">Idea inicial</option>
+                                 <option value="prototipo">Prototipo</option>
+                                 <option value="mvp">Producto Mínimo Viable (MVP)</option>
+                                 <option value="operativa">Startup operativa</option>
+                             </select>
+                         </div>
+                         <div class="form-group">
+                             <label for="descripcionProyecto">Descripción breve de tu proyecto *</label>
+                             <textarea id="descripcionProyecto" name="descripcionProyecto" rows="3" placeholder="Describe tu proyecto en pocas palabras..." required></textarea>
+                         </div>
+                         <div class="form-group">
+                             <label for="contacto">¿Cómo prefieres que te contactemos? *</label>
+                             <select id="contacto" name="contacto" required>
+                                 <option value="">Selecciona una opción</option>
+                                 <option value="email">Correo electrónico</option>
+                                 <option value="whatsapp">WhatsApp</option>
+                                 <option value="llamada">Llamada telefónica</option>
+                                 <option value="reunion">Reunión virtual (Zoom/Meet)</option>
+                             </select>
+                         </div>
+                         <button type="submit" class="btn btn-primary">Enviar mi proyecto</button>
+                     </form>
+                 </div>
+                                 <div class="contacto-info">
+                     <h3>Información de contacto</h3>
+                     <div class="contacto-item">
+                         <i class="fas fa-envelope"></i>
+                         <span>luis.villar@athenaventure.cl</span>
+                     </div>
+                     <div class="contacto-item">
+                         <i class="fas fa-phone"></i>
+                         <span>+56 9 8585 2517</span>
+                     </div>
+                     <div class="contacto-item">
+                         <i class="fas fa-map-marker-alt"></i>
+                         <span>Gral. Manuel Baquedano 239, Oficina 316, Antofagasta</span>
+                     </div>
+                     <div class="contacto-mapa">
+                         <h4>Ubicación</h4>
+                         <div class="mapa-container">
+                             <iframe 
+                                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.1234567890123!2d-70.3987654!3d-23.648789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96afd0c0c0c0c0c0%3A0x0!2sGral.+Manuel+Baquedano+239%2C+Antofagasta%2C+Chile!5e0!3m2!1ses!2scl!4v1234567890123"
+                                 width="100%" 
+                                 height="250" 
+                                 style="border:0;" 
+                                 allowfullscreen="" 
+                                 loading="lazy" 
+                                 referrerpolicy="no-referrer-when-downgrade"
+                                 title="Ubicación de Athena Venture - Gral. Manuel Baquedano 239, Oficina 316, Antofagasta">
+                             </iframe>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="Assent/img/logos/logo 300 x 300.png" alt="Athena Venture" class="footer-logo-img">
+                    <span>ATHENA VENTURE</span>
+                </div>
+                 <div class="footer-links">
+                     <a href="#inicio">Inicio</a>
+                     <a href="#nosotros">Nosotros</a>
+                     <a href="#servicios">Servicios</a>
+                     <a href="athena-lab.html">Athena Lab</a>
+                     <a href="#proyectos">Proyectos</a>
+                     <a href="#alianzas">Alianzas</a>
+                     <a href="#contacto">Contacto</a>
+                 </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Athena Venture. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <div class="login-container">
+                <div class="login-header">
+                    <img src="Assent/img/logos/logo 300 x 300.png" alt="Athena Venture" class="login-logo">
+                    <h2>Acceso Clientes</h2>
+                </div>
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="username">Usuario</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Iniciar Sesión</button>
+                </form>
+                <div class="login-info">
+                    <p>Accede para ver el progreso de tu proyecto y descargar documentación.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Modal -->
+    <div id="dashboardModal" class="modal dashboard-modal">
+        <div class="modal-content dashboard-content">
+            <span class="close" onclick="closeDashboardModal()">&times;</span>
+            <div class="dashboard-container">
+                <div class="dashboard-header">
+                    <h2>Panel de Control - Proyectos</h2>
+                    <div class="user-info">
+                        <span id="currentUser">Usuario</span>
+                        <button onclick="logout()" class="btn btn-secondary">Cerrar Sesión</button>
+                    </div>
+                </div>
+                
+                <!-- Admin Dashboard -->
+                <div id="adminDashboard" class="dashboard-section" style="display: none;">
+                    <div class="dashboard-tabs">
+                        <button class="tab-btn active" onclick="showTab('projects')">Proyectos</button>
+                        <button class="tab-btn" onclick="showTab('milestones')">Hitos y KPIs</button>
+                        <button class="tab-btn" onclick="showTab('documents')">Documentación</button>
+                    </div>
+                    
+                    <div id="projectsTab" class="tab-content active">
+                        <div class="projects-grid">
+                            <div class="project-card">
+                                <h3>Proyecto SM</h3>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 75%"></div>
+                                </div>
+                                <span class="progress-text">75% Completado</span>
+                                <div class="project-actions">
+                                    <button onclick="editProject('sm')" class="btn btn-secondary">Editar</button>
+                                    <button onclick="viewDetails('sm')" class="btn btn-primary">Ver Detalles</button>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <h3>Proyecto Vitech</h3>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 60%"></div>
+                                </div>
+                                <span class="progress-text">60% Completado</span>
+                                <div class="project-actions">
+                                    <button onclick="editProject('vitech')" class="btn btn-secondary">Editar</button>
+                                    <button onclick="viewDetails('vitech')" class="btn btn-primary">Ver Detalles</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="milestonesTab" class="tab-content">
+                        <div class="milestones-container">
+                            <h3>Gestión de Hitos y KPIs</h3>
+                            <form id="milestoneForm" class="milestone-form">
+                                <div class="form-group">
+                                    <label for="projectSelect">Proyecto</label>
+                                    <select id="projectSelect" required>
+                                        <option value="">Seleccionar proyecto</option>
+                                        <option value="sm">Proyecto SM</option>
+                                        <option value="vitech">Proyecto Vitech</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="milestoneName">Nombre del Hito</label>
+                                    <input type="text" id="milestoneName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="milestoneProgress">Progreso (%)</label>
+                                    <input type="number" id="milestoneProgress" min="0" max="100" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="milestoneKPI">KPI</label>
+                                    <input type="text" id="milestoneKPI" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Agregar Hito</button>
+                            </form>
+                            <div id="milestonesList" class="milestones-list">
+                                <!-- Milestones will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="documentsTab" class="tab-content">
+                        <div class="documents-container">
+                            <h3>Gestión de Documentación</h3>
+                            <form id="documentForm" class="document-form">
+                                <div class="form-group">
+                                    <label for="docProjectSelect">Proyecto</label>
+                                    <select id="docProjectSelect" required>
+                                        <option value="">Seleccionar proyecto</option>
+                                        <option value="sm">Proyecto SM</option>
+                                        <option value="vitech">Proyecto Vitech</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="documentName">Nombre del Documento</label>
+                                    <input type="text" id="documentName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="documentFile">Archivo</label>
+                                    <input type="file" id="documentFile" accept=".pdf,.doc,.docx,.xls,.xlsx" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Subir Documento</button>
+                            </form>
+                            <div id="documentsList" class="documents-list">
+                                <!-- Documents will be loaded here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Client Dashboard -->
+                <div id="clientDashboard" class="dashboard-section" style="display: none;">
+                    <div class="client-projects">
+                        <h3>Mis Proyectos</h3>
+                        <div class="client-project-card">
+                            <h4 id="clientProjectName">Proyecto</h4>
+                            <div class="project-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" id="clientProgress" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text" id="clientProgressText">0% Completado</span>
+                            </div>
+                            <div class="project-milestones">
+                                <h5>Hitos del Proyecto</h5>
+                                <div id="clientMilestones" class="milestones-list">
+                                    <!-- Client milestones will be loaded here -->
+                                </div>
+                            </div>
+                            <div class="project-documents">
+                                <h5>Documentación Disponible</h5>
+                                <div id="clientDocuments" class="documents-list">
+                                    <!-- Client documents will be loaded here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="Assent/js/main.js"></script>
+    <script src="Assent/js/login.js"></script>
+    <script src="Assent/js/dashboard.js"></script>
+</body>
+</html>
